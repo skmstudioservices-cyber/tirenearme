@@ -1,0 +1,69 @@
+{
+  "origin": "https://tirenearme.pages.dev",
+  "siteName": "Tyre Shops Near Me",
+  "slug": "tyre-size-and-replacement-guide",
+  "categoryLabel": "tyre shop",
+  "kicker": "Tyre fitment and safety guide",
+  "title": "Tyre Size, Replacement and Repair: What to Check at a Nearby Tyre Shop",
+  "description": "Learn how to read tyre markings, compare replacement options, prepare for a puncture repair and check fitment before visiting a tyre shop.",
+  "intro": "A tyre shop search is most useful when you arrive with the vehicle details and know what to inspect. Tyre size, load and speed ratings, manufacturing date, condition and correct inflation all matter; the cheapest matching-looking tyre is not automatically the correct fit.",
+  "guideCardTitle": "Tyre guide: size markings, repair and replacement",
+  "guideCardDescription": "Decode tyre sidewalls and prepare a practical checklist for an inspection or replacement.",
+  "sections": [
+    {
+      "heading": "Read the complete tyre marking",
+      "body": "A marking such as 205/55 R16 describes nominal width, aspect ratio, construction and rim diameter. Other sidewall markings identify load index, speed symbol and sometimes reinforced or run-flat construction. Use the vehicle handbook or door-jamb placard as the primary fitment reference; do not choose a tyre using rim diameter alone.",
+      "points": [
+        "Match the full approved size and load/speed requirements.",
+        "Check whether front and rear axle fitments differ.",
+        "Confirm tubeless, tube-type, run-flat or reinforced requirements.",
+        "Ask the shop to explain any proposed size change."
+      ]
+    },
+    {
+      "heading": "Repair or replace? Inspect before deciding",
+      "body": "A puncture in the tread may sometimes be repairable, but damage near the sidewall, a large cut, exposed cords, bulges or a tyre driven while severely underinflated can make repair unsafe. Ask the technician to remove and inspect the tyre from inside and explain the repair method.",
+      "points": [
+        "Never ignore a sidewall bulge, deep cut or exposed cord.",
+        "Ask for an internal inspection after a puncture.",
+        "Check tread wear across the tyre for alignment or inflation issues.",
+        "Replace tyres in axle pairs when required by the vehicle or tyre maker."
+      ]
+    },
+    {
+      "heading": "Check the new tyre before it is fitted",
+      "body": "Compare the exact model and size on the invoice with the sidewall, inspect the tyre for visible damage and ask the fitter to balance the wheel. Confirm wheel nuts are tightened to the vehicle maker's specification. After fitting, follow the handbook for pressure checks, rotation intervals and any tyre-pressure monitoring reset.",
+      "points": [
+        "Read the manufacturing date code and ask about stock age policy.",
+        "Check that the valve and wheel are inspected during fitting.",
+        "Request balancing and an alignment check if wear suggests it.",
+        "Keep the invoice and warranty details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a different tyre size from the one on my car?",
+      "a": "Only use a size approved by the vehicle manufacturer or confirmed by a qualified fitment professional. A size change can affect speedometer readings, clearance, handling and warranty terms."
+    },
+    {
+      "q": "Can a sidewall puncture be repaired?",
+      "a": "Sidewall damage is generally not treated like a repairable tread puncture. Have the tyre inspected by a qualified technician and follow the tyre manufacturer's safety guidance."
+    },
+    {
+      "q": "How do I find the correct tyre pressure?",
+      "a": "Use the vehicle manufacturer's placard or handbook, not the maximum pressure printed on the tyre sidewall. Check pressure when tyres are cold."
+    },
+    {
+      "q": "What does the tyre date code mean?",
+      "a": "The final four digits of the common DOT date code indicate the production week and year. Ask the shop to show the code and confirm its stock and warranty policy."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bureau of Indian Standards",
+      "url": "https://www.bis.gov.in/",
+      "note": "For applicable tyre and automotive product standards."
+    }
+  ]
+}
