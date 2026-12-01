@@ -65,5 +65,66 @@
       "url": "https://www.bis.gov.in/",
       "note": "For applicable tyre and automotive product standards."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "tyre-size-tread-damage-and-replacement-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "tyre shop",
+      "title": "Tyre Shop Guide: Size, Tread, Damage and Replacement Checks",
+      "description": "Choose a tyre replacement using checks for the correct size, load and speed ratings, visible wear, installation and invoice details.",
+      "intro": "A nearby tyre-shop listing helps you locate a service provider, but it does not confirm stock, product authenticity or installation quality. Check the vehicle manufacturer's specifications and ask the shop to match the tyre details before purchase.",
+      "sections": [
+        {
+          "heading": "Match the tyre to the vehicle specification",
+          "body": "Tyre size, load index, speed rating and construction must suit the vehicle and the manufacturer's recommendations. Check the sidewall and owner's manual, and ask the shop to explain any proposed alternative. Do not select a tyre only because its price or appearance is attractive.",
+          "points": [
+            "Read the size and ratings on the existing tyre and vehicle information.",
+            "Confirm the replacement matches manufacturer requirements.",
+            "Ask about the date code, warranty and product authenticity."
+          ]
+        },
+        {
+          "heading": "Inspect tread and visible damage",
+          "body": "Uneven wear, cuts, bulges, exposed cords or repeated pressure loss can indicate a problem that needs professional inspection. Tread depth and legal requirements vary by jurisdiction and vehicle category. Have a qualified tyre professional assess a damaged tyre rather than relying on a photograph alone.",
+          "points": [
+            "Ask a professional to inspect cuts, bulges and uneven wear.",
+            "Check tyre pressure using the vehicle's recommended values.",
+            "Do not continue driving on a visibly damaged tyre."
+          ]
+        },
+        {
+          "heading": "Confirm installation and keep records",
+          "body": "Ask whether the quoted price includes fitting, balancing, valve replacement and disposal of the old tyre. Check that wheel nuts are tightened using the correct procedure and that the invoice identifies the tyre model and warranty. Follow the manufacturer's guidance for pressure checks and rotation.",
+          "points": [
+            "Confirm fitting, balancing and other charges before work begins.",
+            "Check the invoice lists model, size and warranty terms.",
+            "Follow the vehicle manufacturer's tyre pressure and maintenance guidance."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I replace a tyre with any tyre of the same diameter?",
+          "a": "No. Width, aspect ratio, construction, load index and speed rating also matter. Follow the vehicle manufacturer's specification."
+        },
+        {
+          "q": "Should I drive on a tyre with a sidewall bulge?",
+          "a": "A bulge can indicate structural damage. Avoid driving on it and seek professional assistance or recovery."
+        },
+        {
+          "q": "What should be included in a tyre-shop quote?",
+          "a": "Confirm the tyre model and size, fitting, balancing, valves, disposal charges and warranty before authorising the work."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Indian Standards",
+          "url": "https://www.bis.gov.in/",
+          "note": "For applicable tyre and automotive product standards."
+        }
+      ]
+    }
   ]
 }
